@@ -1,1 +1,41 @@
-[Welcome to the OOP_Ex4 wiki!](Welcome to the OOP_Ex4 wiki!)
+# Welcome to the OOP_Ex4 wiki!
+## Welcome to our fourth OOP project
+## Overview:
+Writing an algorithms for a pokemon game.    
+In this project we got an online server for a pokemon game, in the game we have the agents and the pokemon,
+our task was to create an algorithm to catch as many pokemons as possible  with as last moves as possible, the pokemons and agents move on a directed weigthed graph.
+In the project we use a few data structures that helped the overall task: 
+1. a directed weighted graph(we used the algorithm froom our third task)
+2. an agent
+3. an pokemon
+beside those main classes we have a few more calsses that we used such as:
+* the main class that start the game 
+* an algorithms class including most of the function that got used to run the game
+* a GUI directory using pygame to draw the graph, agents, pokemon etc.
+
+> The directory of the directed weighted graph contains:
+
+| Class      | Description |
+| :------------| :------------|
+| NodeData  | represents a vertices on the grap |
+| Point3D      |    represents a 3 coordinates point|
+| DiGraph      |    represents an graph based on the vertices and edges |
+| GraphAlgo      |    a data structure based on the DirectedWeightedGraph structrue that offers variuos algorithms | 
+
+> The directory of the GUI contains:
+
+| Class      | Description |
+| :------------| :------------|
+| game_frame  | responsible to draw all the main object on the pygame window |
+| ui_elements      |    contain a button element to be used in the main class of the GUI|
+
+> The src directory containing the directories above and the rest of the class:
+
+| Class      | Description |
+| :------------| :------------|
+| Agent  | represents an agent |
+| algorithms      |    represents all the algorithms |
+| load      |    represents 2 functions to load the agents and the pokemon |
+| Pokemon      |    represents an pokemon | 
+| main      |    responsible to execute the game using all the algorithms and classes | 
+
