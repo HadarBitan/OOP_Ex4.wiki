@@ -8,6 +8,7 @@ In the project we use a few data structures that helped the overall task:
 1. a directed weighted graph(we used the algorithm froom our third task)
 2. an agent
 3. an pokemon
+
 beside those main classes we have a few more calsses that we used such as:
 * the main class that start the game 
 * an algorithms class including most of the function that got used to run the game
