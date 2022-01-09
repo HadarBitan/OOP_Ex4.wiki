@@ -6,8 +6,7 @@ In this project we got an online server for a pokemon game, in the game we have 
 our task was to create an algorithm to catch as many pokemons as possible  with as last moves as possible, the pokemons and agents move on a directed weigthed graph.
 > > our idea was to go over all the agents and assign for each one of them a pokemon to catch, each agent represent a thread and has a function run which chose the next node for this agent as the dest node of the edge his pokemon is lying on.
 this 2 function 1. place agents and 2. catch pokemons are hapening as lomg as the game is runing and each iteration we load the pokemos and the agents all over again becuase the data of every agent is changing every time he catches a pokemon.
-each iteration we also draw the agents un their new places and the new pokemons.
-the code didn't continued to the while client is runing loop as we suspect, but this was the general idea.
+each iteration we also draw the agents in their new places and the new pokemons.
 
 In the project we use a few data structures that helped the overall task: 
 1. a directed weighted graph(we used the algorithm froom our third task)
