@@ -33,7 +33,7 @@ beside those main classes we have a few more calsses that we used such as:
 
 | Class      | Description |
 | :------------| :------------|
-| Agent  | represents an agent |
+| Agent  | represents an agent, implements thread |
 | algorithms      |    represents all the algorithms |
 | load      |    represents 2 functions to load the agents and the pokemon |
 | Pokemon      |    represents an pokemon | 
