@@ -4,19 +4,14 @@
 Writing an algorithms for a pokemon game.    
 In this project we got an online server for a pokemon game, in the game we have the agents and the pokemon,
 our task was to create an algorithm to catch as many pokemons as possible  with as last moves as possible, the pokemons and agents move on a directed weigthed graph.
-> > our idea was to go over all the agents and assign for each one of them a pokemon to catch, we assign the pokemons to the agent according to wich pokemon is closer to the agent.
-this 2 function 1. divide pokemon and 2. catch pokemons are hapening as long as the game is runing and each iteration we load the pokemos and the agents all over again becuase the data of every agent is changing every time he catches a pokemon.
-each iteration we also draw the agents in their new places and the new pokemons.
+> > our idea was to go over all the agents and assign for each one of them a pokemon to catch, we assign the pokemons to the agent according to which pokemon is closer to the agent.
+We use the shortest path function from the graph algorithms to find the closer pokemon to a specific agent.
 
-In the project we use a few data structures that helped the overall task: 
-1. a directed weighted graph(we used the algorithm froom our third task)
-2. an agent
-3. an pokemon
-
-beside those main classes we have a few more calsses that we used such as:
-* the main class that start the game 
-* an algorithms class including most of the function that got used to run the game
-* a GUI directory using pygame to draw the graph, agents, pokemon etc.
+In this project we used in our last project assignment to create an directed weigthed graph, so we took the the classes we create there to this project, beside th graph classes we have 2 more classes, 
+1. client
+2. main
+the client is responisible on the server and was giving to us from the begining.
+The main class we created runs all the code and algorithms of the priject so the game can run.
 
 > The directory of the directed weighted graph contains:
 
@@ -38,9 +33,6 @@ beside those main classes we have a few more calsses that we used such as:
 
 | Class      | Description |
 | :------------| :------------|
-| Agent  | represents an agent, implements thread |
-| algorithms      |    represents all the algorithms |
-| load      |    represents 2 functions to load the agents and the pokemon |
-| Pokemon      |    represents an pokemon | 
+| algorithms      |    represents the main algorithms |
 | main      |    responsible to execute the game using all the algorithms and classes | 
 
