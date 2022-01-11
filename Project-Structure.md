@@ -25,21 +25,3 @@
 + The class that contains the whole algorithms that can be used on a graph.
      + **graph:** the graph that the algorithms being used on. 
 
-
-# Agent structure
-+ represent an agent.
-  + **_id:** specific key associated with this agent.
-  + **_value:** a score of the agent, increase each time the agent catches a pokemon.
-  + **_src:** the source node of the agent, aka where the agent is placed now.
-  + **_dest:** the destination of the agent, aka where the agent needs to go.
-  + **_speed:** the speed of the agent, increase each time the agent catches a pokemon.
-  + **_pos:** the cuurent position of the agent.
-  + **_pokemon:** the pokemon assigned to the agent to be catch.
-
-
-# Pokemon structure
-+ represent an pokemon.
-  + **_value:** the points of the pokemon, the agent score increased by it when this pokemon getting caught.
-  + **_type:** the type of the edge the pokemon is lying on.
-  + **_pos:** the cuurent position of the pokemon.
-  + **_edge:** the edge the pokemon lying on.
