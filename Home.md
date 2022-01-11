@@ -25,7 +25,7 @@ The algorithms class contain the four main function to run the game.
 | GraphAlgo      |    a data structure based on the DirectedWeightedGraph structrue that offers variuos algorithms | 
 
 
-> The src directory containing the directories above and the rest of the class:
+> The src directory containing the directory above and the rest of the class:
 
 | Class      | Description |
 | :------------| :------------|
