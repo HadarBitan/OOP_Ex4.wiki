@@ -1,5 +1,6 @@
 ### case 0->
-![gif case0](https://user-images.githubusercontent.com/86705118/148907064-c66e27fd-9a1d-4b58-b82b-4a1e1bb5e890.jpg)
+![gif case0](https://user-images.githubusercontent.com/86705118/148907197-aa23af05-a35d-4d6e-aa77-8a87c23898a5.gif)
+
 
 
 ### case 10->
