@@ -7,11 +7,13 @@ our task was to create an algorithm to catch as many pokemons as possible  with 
 > > our idea was to go over all the agents and assign for each one of them a pokemon to catch, we assign the pokemons to the agent according to which pokemon is closer to the agent.
 We use the shortest path function from the graph algorithms to find the closer pokemon to a specific agent.
 
-In this project we used in our last project assignment to create an directed weigthed graph, so we took the the classes we create there to this project, beside th graph classes we have 2 more classes, 
+In this project we used in our last project assignment to create an directed weigthed graph, so we took the the classes we create there to this project, beside th graph classes we have 3 more classes, 
 1. client
 2. main
-the client is responisible on the server and was giving to us from the begining.
+3. algorithms
+The client is responisible on the server and was giving to us from the begining.
 The main class we created runs all the code and algorithms of the priject so the game can run.
+The algorithms class contain the three main function to run the game.
 
 > The directory of the directed weighted graph contains:
 
