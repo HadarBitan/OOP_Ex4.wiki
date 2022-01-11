@@ -1,5 +1,5 @@
 ### case 0->
-https://user-images.githubusercontent.com/86705118/148906116-b036e6e1-e91a-41b9-9b3c-5ee7c2a14976.mp4
+![gif case0](https://user-images.githubusercontent.com/86705118/148907064-c66e27fd-9a1d-4b58-b82b-4a1e1bb5e890.jpg)
 
 
 ### case 10->
