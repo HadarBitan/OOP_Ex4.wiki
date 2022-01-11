@@ -24,12 +24,6 @@ The algorithms class contain the four main function to run the game.
 | DiGraph      |    represents an graph based on the vertices and edges |
 | GraphAlgo      |    a data structure based on the DirectedWeightedGraph structrue that offers variuos algorithms | 
 
-> The directory of the GUI contains:
-
-| Class      | Description |
-| :------------| :------------|
-| game_frame  | responsible to draw all the main object on the pygame window |
-| ui_elements      |    contain a button element to be used in the main class of the GUI|
 
 > The src directory containing the directories above and the rest of the class:
 
