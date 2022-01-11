@@ -13,7 +13,7 @@ In this project we used in our last project assignment to create an directed wei
 3. algorithms
 The client is responisible on the server and was giving to us from the begining.
 The main class we created runs all the code and algorithms of the priject so the game can run.
-The algorithms class contain the three main function to run the game.
+The algorithms class contain the four main function to run the game.
 
 > The directory of the directed weighted graph contains:
 
