@@ -4,11 +4,12 @@
 
 
 ### case 10->
-https://user-images.githubusercontent.com/86705118/148900352-6b13c68b-fc54-42e8-9df4-7a945ec2dda8.mp4
+![gif case10](https://user-images.githubusercontent.com/86705118/148907284-0a8f3486-229f-4440-a7eb-6e72c85b2b9b.gif)
+
 
 
 ### case 15->
-https://user-images.githubusercontent.com/86705118/148900360-6520559d-940a-47af-b7e3-3200618bc6e6.mp4
+![gif case15](https://user-images.githubusercontent.com/86705118/148907300-4496c0e5-3195-45a2-addd-86da290a56f2.gif)
 
 
 
