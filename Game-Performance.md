@@ -1,10 +1,13 @@
 ### case 0->
-![case 0](https://user-images.githubusercontent.com/86705118/148791736-107b610f-f1fd-4596-b391-964f921654e6.png)
+https://user-images.githubusercontent.com/86705118/148900347-a53f0d00-bbfc-47da-8a91-c3b05ca5b255.mp4
 
 
 ### case 10->
-![case 10](https://user-images.githubusercontent.com/86705118/148791888-3ccbc8f5-cb2c-4c61-b12f-1a344760a7c4.png)
+https://user-images.githubusercontent.com/86705118/148900352-6b13c68b-fc54-42e8-9df4-7a945ec2dda8.mp4
 
 
 ### case 15->
-![case 15](https://user-images.githubusercontent.com/86705118/148791877-bd969238-4780-404f-ae56-a5119820d816.png)
+https://user-images.githubusercontent.com/86705118/148900360-6520559d-940a-47af-b7e3-3200618bc6e6.mp4
+
+
+
